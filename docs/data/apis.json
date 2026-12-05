@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05 15:04:22",
+  "timestamp": "2026-12-05 23:44:40",
   "total": 74,
   "online": 62,
   "offline": 12,
@@ -13,7 +13,7 @@
       "source_url": "https://www.ziyuanzu.com/source/piaolingyingyuanziyuanzhan",
       "status": "在线",
       "status_code": 403,
-      "response_ms": 141.38,
+      "response_ms": 81.83,
       "rating": 4.4,
       "speed": "medium",
       "resource_count": 98019,
@@ -32,7 +32,7 @@
       "source_url": "https://www.ziyuanzu.com/source/155ziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 141.76,
+      "response_ms": 90.86,
       "rating": 4.3,
       "speed": "medium",
       "resource_count": 183497,
@@ -45,70 +45,13 @@
       "description": "155资源采集站，提供影视资源API接口"
     },
     {
-      "name": "金鹰资源站",
-      "api": "https://jyzyapi.com/provide/vod/",
-      "link": "https://jyzyapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/jinyingziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 143.78,
-      "rating": 4.4,
-      "speed": "medium",
-      "resource_count": 110878,
-      "today_updates": 17,
-      "tags": [
-        "m3u8",
-        "直链",
-        "稳定"
-      ],
-      "description": "金鹰资源采集站，m3u8直链"
-    },
-    {
-      "name": "极速资源站",
-      "api": "https://jszyapi.com/api.php/provide/vod/",
-      "link": "https://jszyapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/jisuziyuanzhan",
-      "status": "在线",
-      "status_code": 403,
-      "response_ms": 148.16,
-      "rating": 4.4,
-      "speed": "fast",
-      "resource_count": 109145,
-      "today_updates": 16,
-      "tags": [
-        "极速",
-        "JSON",
-        "采集站"
-      ],
-      "description": "极速资源采集站，JSON接口"
-    },
-    {
-      "name": "越南资源站",
-      "api": "https://api.vnzyz.com/api.php/provide/vod/",
-      "link": "https://api.vnzyz.com",
-      "source_url": "https://www.ziyuanzu.com/source/yuenanziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 177.15,
-      "rating": 4.1,
-      "speed": "fast",
-      "resource_count": 13101,
-      "today_updates": 20,
-      "tags": [
-        "API",
-        "精品",
-        "新站"
-      ],
-      "description": "越南资源采集站，提供影视资源API接口"
-    },
-    {
       "name": "无尽资源站",
       "api": "https://api.wujinapi.me/api.php/provide/vod/",
       "link": "https://api.wujinapi.me",
       "source_url": "https://www.ziyuanzu.com/source/wujinziyuanzhan",
       "status": "在线",
       "status_code": 403,
-      "response_ms": 184.56,
+      "response_ms": 102.08,
       "rating": 4.5,
       "speed": "fast",
       "resource_count": 118487,
@@ -121,79 +64,42 @@
       "description": "无尽资源采集站，资源丰富稳定"
     },
     {
-      "name": "黄色仓库资源",
-      "api": "https://hsckzy888.com/api.php/provide/vod",
-      "link": "https://hsckzy888.com",
-      "source_url": "https://www.ziyuanzu.com/source/huangsecangkuziyuan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 212.72,
-      "rating": 4.2,
-      "speed": "fast",
-      "resource_count": 64442,
-      "today_updates": 20,
-      "tags": [
-        "热门",
-        "精品",
-        "稳定"
-      ],
-      "description": "黄色仓库资源采集站，提供影视资源API接口"
-    },
-    {
-      "name": "豆豆资源站",
-      "api": "https://api.douapi.cc/api.php/provide/vod",
-      "link": "https://api.douapi.cc",
-      "source_url": "https://www.ziyuanzu.com/source/doudouziyuanzhan",
+      "name": "极速资源站",
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "link": "https://jszyapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/jisuziyuanzhan",
       "status": "在线",
       "status_code": 403,
-      "response_ms": 215.15,
-      "rating": 4,
+      "response_ms": 104.83,
+      "rating": 4.4,
+      "speed": "fast",
+      "resource_count": 109145,
+      "today_updates": 16,
+      "tags": [
+        "极速",
+        "JSON",
+        "采集站"
+      ],
+      "description": "极速资源采集站，JSON接口"
+    },
+    {
+      "name": "金鹰资源站",
+      "api": "https://jyzyapi.com/provide/vod/",
+      "link": "https://jyzyapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/jinyingziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 111.37,
+      "rating": 4.4,
       "speed": "medium",
-      "resource_count": 54823,
-      "today_updates": 20,
+      "resource_count": 110878,
+      "today_updates": 17,
       "tags": [
-        "成人",
-        "采集站"
-      ],
-      "description": "豆豆资源采集站"
-    },
-    {
-      "name": "最大资源站",
-      "api": "http://zuidazy.me/api.php/provide/vod/",
-      "link": "http://zuidazy.me",
-      "source_url": "https://www.ziyuanzu.com/source/zuidaziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 241.83,
-      "rating": 4.5,
-      "speed": "fast",
-      "resource_count": 122136,
-      "today_updates": 5,
-      "tags": [
-        "资源量大",
-        "老牌",
+        "m3u8",
+        "直链",
         "稳定"
       ],
-      "description": "最大资源采集站，资源量最大"
-    },
-    {
-      "name": "滴滴资源站",
-      "api": "https://api.ddapi.cc/api.php/provide/vod/",
-      "link": "https://api.ddapi.cc",
-      "source_url": "https://www.ziyuanzu.com/source/didiziyuanzhan",
-      "status": "在线",
-      "status_code": 403,
-      "response_ms": 242.04,
-      "rating": 4,
-      "speed": "fast",
-      "resource_count": 44118,
-      "today_updates": 20,
-      "tags": [
-        "精品",
-        "API",
-        "采集站"
-      ],
-      "description": "滴滴资源采集站，提供影视资源API接口"
+      "description": "金鹰资源采集站，m3u8直链"
     },
     {
       "name": "X水机资源站",
@@ -202,7 +108,7 @@
       "source_url": "https://www.ziyuanzu.com/source/xshuijiziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 250.9,
+      "response_ms": 144.35,
       "rating": 4,
       "speed": "slow",
       "resource_count": 23465,
@@ -214,23 +120,77 @@
       "description": "X水机资源采集站"
     },
     {
-      "name": "鸭鸭资源站",
-      "api": "https://cj.yayazy.net/api.php/provide/vod/",
-      "link": "https://cj.yayazy.net",
-      "source_url": "https://www.ziyuanzu.com/source/yayaziyuanzhan",
+      "name": "黄av资源站",
+      "api": "https://www.pgxdy.com/api/json.php",
+      "link": "https://www.pgxdy.com",
+      "source_url": "https://www.ziyuanzu.com/source/huangavziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 263.89,
-      "rating": 4.4,
-      "speed": "fast",
-      "resource_count": 120171,
-      "today_updates": 5,
+      "response_ms": 150.95,
+      "rating": 4,
+      "speed": "slow",
+      "resource_count": 23625,
+      "today_updates": 12,
       "tags": [
-        "稳定",
-        "资源丰富",
+        "成人",
         "采集站"
       ],
-      "description": "丫丫资源采集站，资源丰富稳定"
+      "description": "黄av资源采集站"
+    },
+    {
+      "name": "美少女资源站",
+      "api": "https://www.msnii.com/api/json.php",
+      "link": "https://www.msnii.com",
+      "source_url": "https://www.ziyuanzu.com/source/meishaonvziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 151.88,
+      "rating": 4,
+      "speed": "slow",
+      "resource_count": 24752,
+      "today_updates": 12,
+      "tags": [
+        "成人",
+        "采集站"
+      ],
+      "description": "美少女资源采集站"
+    },
+    {
+      "name": "越南资源站",
+      "api": "https://api.vnzyz.com/api.php/provide/vod/",
+      "link": "https://api.vnzyz.com",
+      "source_url": "https://www.ziyuanzu.com/source/yuenanziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 153.54,
+      "rating": 4.1,
+      "speed": "fast",
+      "resource_count": 13101,
+      "today_updates": 20,
+      "tags": [
+        "API",
+        "精品",
+        "新站"
+      ],
+      "description": "越南资源采集站，提供影视资源API接口"
+    },
+    {
+      "name": "香X儿资源站",
+      "api": "https://www.gdlsp.com/api/json.php",
+      "link": "https://www.gdlsp.com",
+      "source_url": "https://www.ziyuanzu.com/source/xiangxerziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 159.11,
+      "rating": 4,
+      "speed": "slow",
+      "resource_count": 23787,
+      "today_updates": 12,
+      "tags": [
+        "成人",
+        "采集站"
+      ],
+      "description": "香X儿资源采集站"
     },
     {
       "name": "大X子资源站",
@@ -239,7 +199,7 @@
       "source_url": "https://www.ziyuanzu.com/source/daxziziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 279.22,
+      "response_ms": 185.91,
       "rating": 4.4,
       "speed": "medium",
       "resource_count": 127826,
@@ -258,7 +218,7 @@
       "source_url": "https://www.ziyuanzu.com/source/baipiaoziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 285.89,
+      "response_ms": 190.93,
       "rating": 4,
       "speed": "slow",
       "resource_count": 23459,
@@ -270,13 +230,88 @@
       "description": "白嫖资源采集站"
     },
     {
+      "name": "黄色仓库资源",
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "link": "https://hsckzy888.com",
+      "source_url": "https://www.ziyuanzu.com/source/huangsecangkuziyuan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 226.46,
+      "rating": 4.2,
+      "speed": "fast",
+      "resource_count": 64442,
+      "today_updates": 20,
+      "tags": [
+        "热门",
+        "精品",
+        "稳定"
+      ],
+      "description": "黄色仓库资源采集站，提供影视资源API接口"
+    },
+    {
+      "name": "豆豆资源站",
+      "api": "https://api.douapi.cc/api.php/provide/vod",
+      "link": "https://api.douapi.cc",
+      "source_url": "https://www.ziyuanzu.com/source/doudouziyuanzhan",
+      "status": "在线",
+      "status_code": 403,
+      "response_ms": 232.75,
+      "rating": 4,
+      "speed": "medium",
+      "resource_count": 54823,
+      "today_updates": 20,
+      "tags": [
+        "成人",
+        "采集站"
+      ],
+      "description": "豆豆资源采集站"
+    },
+    {
+      "name": "滴滴资源站",
+      "api": "https://api.ddapi.cc/api.php/provide/vod/",
+      "link": "https://api.ddapi.cc",
+      "source_url": "https://www.ziyuanzu.com/source/didiziyuanzhan",
+      "status": "在线",
+      "status_code": 403,
+      "response_ms": 233.88,
+      "rating": 4,
+      "speed": "fast",
+      "resource_count": 44118,
+      "today_updates": 20,
+      "tags": [
+        "精品",
+        "API",
+        "采集站"
+      ],
+      "description": "滴滴资源采集站，提供影视资源API接口"
+    },
+    {
+      "name": "最大资源站",
+      "api": "http://zuidazy.me/api.php/provide/vod/",
+      "link": "http://zuidazy.me",
+      "source_url": "https://www.ziyuanzu.com/source/zuidaziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 235.94,
+      "rating": 4.5,
+      "speed": "fast",
+      "resource_count": 122136,
+      "today_updates": 5,
+      "tags": [
+        "资源量大",
+        "老牌",
+        "稳定"
+      ],
+      "description": "最大资源采集站，资源量最大"
+    },
+    {
       "name": "红牛资源站",
       "api": "http://hongniuzy2.com/api.php/provide/vod/",
       "link": "http://hongniuzy2.com",
       "source_url": "https://www.ziyuanzu.com/source/hongniuziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 299.77,
+      "response_ms": 240.52,
       "rating": 4.5,
       "speed": "medium",
       "resource_count": 110302,
@@ -289,42 +324,23 @@
       "description": "红牛资源采集站，m3u8直链，老牌稳定"
     },
     {
-      "name": "光速资源站",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-      "link": "https://api.guangsuapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/guangsuziyuanzhan",
+      "name": "鸭鸭资源站",
+      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "link": "https://cj.yayazy.net",
+      "source_url": "https://www.ziyuanzu.com/source/yayaziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 321.03,
-      "rating": 4.3,
+      "response_ms": 240.81,
+      "rating": 4.4,
       "speed": "fast",
-      "resource_count": 110878,
-      "today_updates": 17,
+      "resource_count": 120171,
+      "today_updates": 5,
       "tags": [
-        "极速",
-        "m3u8",
-        "直链"
+        "稳定",
+        "资源丰富",
+        "采集站"
       ],
-      "description": "光速加载资源站，m3u8直链"
-    },
-    {
-      "name": "色猫资源站",
-      "api": "https://caiji.semaozy.net/inc/api.php",
-      "link": "https://caiji.semaozy.net",
-      "source_url": "https://www.ziyuanzu.com/source/semaoziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 325.17,
-      "rating": 4.2,
-      "speed": "fast",
-      "resource_count": 50000,
-      "today_updates": 0,
-      "tags": [
-        "采集站",
-        "影视资源",
-        "高清"
-      ],
-      "description": "色猫资源采集站，提供影视资源API接口"
+      "description": "丫丫资源采集站，资源丰富稳定"
     },
     {
       "name": "虎牙资源站",
@@ -333,7 +349,7 @@
       "source_url": "https://www.ziyuanzu.com/source/huyaziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 341.41,
+      "response_ms": 243.14,
       "rating": 4.4,
       "speed": "medium",
       "resource_count": 109818,
@@ -346,13 +362,32 @@
       "description": "虎牙资源采集站，资源丰富"
     },
     {
+      "name": "光速资源站",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "link": "https://api.guangsuapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/guangsuziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 270.24,
+      "rating": 4.3,
+      "speed": "fast",
+      "resource_count": 110878,
+      "today_updates": 17,
+      "tags": [
+        "极速",
+        "m3u8",
+        "直链"
+      ],
+      "description": "光速加载资源站，m3u8直链"
+    },
+    {
       "name": "麻豆资源站",
       "api": "https://91md.me/api.php/provide/vod/",
       "link": "https://91md.me",
       "source_url": "https://www.ziyuanzu.com/source/madouziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 428.68,
+      "response_ms": 270.59,
       "rating": 4.2,
       "speed": "medium",
       "resource_count": 37495,
@@ -371,7 +406,7 @@
       "source_url": "https://www.ziyuanzu.com/source/xiaojiziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 435.52,
+      "response_ms": 272.31,
       "rating": 4.1,
       "speed": "medium",
       "resource_count": 80640,
@@ -384,42 +419,42 @@
       "description": "小鸡资源采集站，提供影视资源API接口"
     },
     {
-      "name": "爱坤资源站",
-      "api": "https://ikunzyapi.com/api.php/provide/vod/",
-      "link": "https://ikunzyapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/aikunziyuanzhan",
+      "name": "奶香香资源站",
+      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "link": "https://naixxzy.com",
+      "source_url": "https://www.ziyuanzu.com/source/naixiangxiangziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 436.01,
-      "rating": 4,
+      "response_ms": 362.53,
+      "rating": 4.5,
       "speed": "medium",
-      "resource_count": 66683,
-      "today_updates": 20,
+      "resource_count": 175434,
+      "today_updates": 50,
       "tags": [
-        "影视资源",
-        "采集站",
+        "极速",
+        "综合",
         "API"
       ],
-      "description": "爱坤资源采集站，提供影视资源API接口"
+      "description": "奶香香资源采集站，提供影视资源API接口"
     },
     {
-      "name": "湿乐园资源站",
-      "api": "https://xxavs.com/api.php/provide/vod/",
-      "link": "https://xxavs.com",
-      "source_url": "https://www.ziyuanzu.com/source/shileyuanziyuanzhan",
+      "name": "色猫资源站",
+      "api": "https://caiji.semaozy.net/inc/api.php",
+      "link": "https://caiji.semaozy.net",
+      "source_url": "https://www.ziyuanzu.com/source/semaoziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 438.02,
-      "rating": 4.1,
-      "speed": "medium",
-      "resource_count": 220238,
-      "today_updates": 2,
+      "response_ms": 367.57,
+      "rating": 4.2,
+      "speed": "fast",
+      "resource_count": 50000,
+      "today_updates": 0,
       "tags": [
-        "综合",
-        "高清",
-        "热门"
+        "采集站",
+        "影视资源",
+        "高清"
       ],
-      "description": "湿乐园采集站，提供影视资源API接口"
+      "description": "色猫资源采集站，提供影视资源API接口"
     },
     {
       "name": "牛牛资源",
@@ -428,7 +463,7 @@
       "source_url": "https://www.ziyuanzu.com/source/niuniuziyuan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 443.94,
+      "response_ms": 384.53,
       "rating": 4.5,
       "speed": "medium",
       "resource_count": 122131,
@@ -447,7 +482,7 @@
       "source_url": "https://www.ziyuanzu.com/source/senlinziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 458.01,
+      "response_ms": 386.64,
       "rating": 4.3,
       "speed": "medium",
       "resource_count": 251456,
@@ -460,60 +495,42 @@
       "description": "森林资源采集站，提供影视资源API接口"
     },
     {
-      "name": "天涯影视资源站",
-      "api": "https://tyyszyapi.com/api.php/provide/vod/",
-      "link": "https://tyyszyapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/tianyayingshiziyuanzhan",
+      "name": "百度云资源站",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "link": "https://api.apibdzy.com",
+      "source_url": "https://www.ziyuanzu.com/source/baiduyunziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 516.4,
-      "rating": 4.4,
-      "speed": "fast",
-      "resource_count": 69330,
-      "today_updates": 13,
-      "tags": [
-        "稳定",
-        "影视资源",
-        "采集站"
-      ],
-      "description": "天涯影视资源采集站，稳定可靠"
-    },
-    {
-      "name": "黄av资源站",
-      "api": "https://www.pgxdy.com/api/json.php",
-      "link": "https://www.pgxdy.com",
-      "source_url": "https://www.ziyuanzu.com/source/huangavziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 519.69,
-      "rating": 4,
+      "response_ms": 428.68,
+      "rating": 4.3,
       "speed": "slow",
-      "resource_count": 23625,
-      "today_updates": 12,
+      "resource_count": 48126,
+      "today_updates": 3,
       "tags": [
-        "成人",
+        "资源丰富",
+        "稳定",
         "采集站"
       ],
-      "description": "黄av资源采集站"
+      "description": "百度云资源采集站，资源丰富稳定"
     },
     {
-      "name": "奥斯卡资源站",
-      "api": "https://aosikazy.com/api.php/provide/vod/",
-      "link": "https://aosikazy.com",
-      "source_url": "https://www.ziyuanzu.com/source/aosikaziyuanzhan",
+      "name": "樱花资源站",
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "link": "https://m3u8.apiyhzy.com",
+      "source_url": "https://www.ziyuanzu.com/source/yinghuaziyuanzhan",
       "status": "在线",
-      "status_code": 200,
-      "response_ms": 527.28,
-      "rating": 4.2,
+      "status_code": 500,
+      "response_ms": 431.82,
+      "rating": 4.4,
       "speed": "medium",
-      "resource_count": 212318,
-      "today_updates": 50,
+      "resource_count": 102002,
+      "today_updates": 20,
       "tags": [
-        "影视资源",
-        "精品",
-        "采集站"
+        "极速",
+        "API",
+        "精品"
       ],
-      "description": "奥斯卡资源采集站，提供影视资源API接口"
+      "description": "樱花资源采集站，提供影视资源API接口"
     },
     {
       "name": "JKUN资源站",
@@ -522,7 +539,7 @@
       "source_url": "https://www.ziyuanzu.com/source/jkunziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 543.6,
+      "response_ms": 439.95,
       "rating": 4.4,
       "speed": "medium",
       "resource_count": 129699,
@@ -535,23 +552,42 @@
       "description": "JKUN资源采集站，提供影视资源API接口"
     },
     {
-      "name": "索尼采集站",
-      "api": "https://suonizy.net/api.php/provide/vod/",
-      "link": "https://suonizy.net",
-      "source_url": "https://www.ziyuanzu.com/source/suonicaijizhan",
+      "name": "天涯影视资源站",
+      "api": "https://tyyszyapi.com/api.php/provide/vod/",
+      "link": "https://tyyszyapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/tianyayingshiziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 543.82,
+      "response_ms": 482.14,
       "rating": 4.4,
-      "speed": "medium",
-      "resource_count": 142917,
-      "today_updates": 20,
+      "speed": "fast",
+      "resource_count": 69330,
+      "today_updates": 13,
       "tags": [
-        "资源丰富",
         "稳定",
+        "影视资源",
         "采集站"
       ],
-      "description": "索尼采集站，资源丰富稳定"
+      "description": "天涯影视资源采集站，稳定可靠"
+    },
+    {
+      "name": "玉兔资源站",
+      "api": "https://apiyutu.com/api.php/provide/vod/",
+      "link": "https://apiyutu.com",
+      "source_url": "https://www.ziyuanzu.com/source/yutuziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 486.13,
+      "rating": 4.2,
+      "speed": "fast",
+      "resource_count": 209913,
+      "today_updates": 10,
+      "tags": [
+        "影视资源",
+        "API",
+        "高清"
+      ],
+      "description": "玉兔资源采集站，提供影视资源API接口"
     },
     {
       "name": "新极品资源站",
@@ -560,7 +596,7 @@
       "source_url": "https://www.ziyuanzu.com/source/xinjipinziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 546.23,
+      "response_ms": 501.08,
       "rating": 4.8,
       "speed": "medium",
       "resource_count": 56144,
@@ -574,107 +610,13 @@
       "description": "新极品资源采集站，无广告无水印秒播"
     },
     {
-      "name": "番号资源站",
-      "api": "http://fhapi9.com/api.php/provide/vod/",
-      "link": "http://fhapi9.com",
-      "source_url": "https://www.ziyuanzu.com/source/fanhaoziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 583.9,
-      "rating": 4.1,
-      "speed": "medium",
-      "resource_count": 228651,
-      "today_updates": 20,
-      "tags": [
-        "综合",
-        "精品",
-        "极速"
-      ],
-      "description": "番号资源采集站，提供影视资源API接口"
-    },
-    {
-      "name": "玉兔资源站",
-      "api": "https://apiyutu.com/api.php/provide/vod/",
-      "link": "https://apiyutu.com",
-      "source_url": "https://www.ziyuanzu.com/source/yutuziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 587.77,
-      "rating": 4.2,
-      "speed": "fast",
-      "resource_count": 209913,
-      "today_updates": 10,
-      "tags": [
-        "影视资源",
-        "API",
-        "高清"
-      ],
-      "description": "玉兔资源采集站，提供影视资源API接口"
-    },
-    {
-      "name": "樱花资源站",
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "link": "https://m3u8.apiyhzy.com",
-      "source_url": "https://www.ziyuanzu.com/source/yinghuaziyuanzhan",
-      "status": "在线",
-      "status_code": 500,
-      "response_ms": 603.67,
-      "rating": 4.4,
-      "speed": "medium",
-      "resource_count": 102002,
-      "today_updates": 20,
-      "tags": [
-        "极速",
-        "API",
-        "精品"
-      ],
-      "description": "樱花资源采集站，提供影视资源API接口"
-    },
-    {
-      "name": "香X儿资源站",
-      "api": "https://www.gdlsp.com/api/json.php",
-      "link": "https://www.gdlsp.com",
-      "source_url": "https://www.ziyuanzu.com/source/xiangxerziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 606.15,
-      "rating": 4,
-      "speed": "slow",
-      "resource_count": 23787,
-      "today_updates": 12,
-      "tags": [
-        "成人",
-        "采集站"
-      ],
-      "description": "香X儿资源采集站"
-    },
-    {
-      "name": "魔都资源站",
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-      "link": "https://www.mdzyapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/modouziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 618.31,
-      "rating": 4.5,
-      "speed": "slow",
-      "resource_count": 87456,
-      "today_updates": 17,
-      "tags": [
-        "资源丰富",
-        "稳定",
-        "采集站"
-      ],
-      "description": "魔都资源采集站，资源丰富稳定"
-    },
-    {
       "name": "老色X资源站",
       "api": "https://apilsbzy1.com/api.php/provide/vod/",
       "link": "https://apilsbzy1.com",
       "source_url": "https://www.ziyuanzu.com/source/laosexziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 627.08,
+      "response_ms": 523.92,
       "rating": 4.2,
       "speed": "fast",
       "resource_count": 209913,
@@ -687,60 +629,61 @@
       "description": "老色X资源采集站，提供影视资源API接口"
     },
     {
-      "name": "美少女资源站",
-      "api": "https://www.msnii.com/api/json.php",
-      "link": "https://www.msnii.com",
-      "source_url": "https://www.ziyuanzu.com/source/meishaonvziyuanzhan",
+      "name": "爱坤资源站",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/",
+      "link": "https://ikunzyapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/aikunziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 637.53,
+      "response_ms": 537.06,
       "rating": 4,
-      "speed": "slow",
-      "resource_count": 24752,
-      "today_updates": 12,
-      "tags": [
-        "成人",
-        "采集站"
-      ],
-      "description": "美少女资源采集站"
-    },
-    {
-      "name": "奶香香资源站",
-      "api": "https://naixxzy.com/api.php/provide/vod/",
-      "link": "https://naixxzy.com",
-      "source_url": "https://www.ziyuanzu.com/source/naixiangxiangziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 680.41,
-      "rating": 4.5,
       "speed": "medium",
-      "resource_count": 175434,
-      "today_updates": 50,
+      "resource_count": 66683,
+      "today_updates": 20,
       "tags": [
-        "极速",
-        "综合",
+        "影视资源",
+        "采集站",
         "API"
       ],
-      "description": "奶香香资源采集站，提供影视资源API接口"
+      "description": "爱坤资源采集站，提供影视资源API接口"
     },
     {
-      "name": "速播资源站",
-      "api": "https://subocj.com/api.php/provide/vod/",
-      "link": "https://subocj.com",
-      "source_url": "https://www.ziyuanzu.com/source/suboziyuanzhan",
+      "name": "索尼采集站",
+      "api": "https://suonizy.net/api.php/provide/vod/",
+      "link": "https://suonizy.net",
+      "source_url": "https://www.ziyuanzu.com/source/suonicaijizhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 749.34,
+      "response_ms": 540.07,
       "rating": 4.4,
       "speed": "medium",
-      "resource_count": 110815,
-      "today_updates": 17,
+      "resource_count": 142917,
+      "today_updates": 20,
       "tags": [
-        "JSON",
+        "资源丰富",
         "稳定",
         "采集站"
       ],
-      "description": "速播资源采集站，JSON接口"
+      "description": "索尼采集站，资源丰富稳定"
+    },
+    {
+      "name": "番号资源站",
+      "api": "http://fhapi9.com/api.php/provide/vod/",
+      "link": "http://fhapi9.com",
+      "source_url": "https://www.ziyuanzu.com/source/fanhaoziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 558.49,
+      "rating": 4.1,
+      "speed": "medium",
+      "resource_count": 228651,
+      "today_updates": 20,
+      "tags": [
+        "综合",
+        "精品",
+        "极速"
+      ],
+      "description": "番号资源采集站，提供影视资源API接口"
     },
     {
       "name": "杏吧资源站",
@@ -749,7 +692,7 @@
       "source_url": "https://www.ziyuanzu.com/source/xingbaziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 782.47,
+      "response_ms": 595.12,
       "rating": 4,
       "speed": "medium",
       "resource_count": 109311,
@@ -762,80 +705,61 @@
       "description": "杏吧资源采集站，提供影视资源API接口"
     },
     {
-      "name": "猫眼资源",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "link": "https://api.maoyanapi.top",
-      "source_url": "https://www.ziyuanzu.com/source/maoyanziyuan",
+      "name": "豪华资源站",
+      "api": "https://haohuazy.com/api.php/provide/vod/",
+      "link": "https://haohuazy.com",
+      "source_url": "https://www.ziyuanzu.com/source/haohuaziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 804.81,
-      "rating": 4.4,
-      "speed": "medium",
-      "resource_count": 33824,
-      "today_updates": 30,
-      "tags": [
-        "稳定",
-        "可靠",
-        "采集站"
-      ],
-      "description": "猫眼资源采集站，稳定可靠"
-    },
-    {
-      "name": "鲨鱼资源站",
-      "api": "https://shayuapi.com/api.php/provide/vod/",
-      "link": "https://shayuapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/shayuziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 815.94,
-      "rating": 4.4,
-      "speed": "medium",
-      "resource_count": 278130,
-      "today_updates": 20,
-      "tags": [
-        "影视资源",
-        "综合",
-        "新站"
-      ],
-      "description": "鲨鱼资源采集站，提供影视资源API接口"
-    },
-    {
-      "name": "辣椒资源站",
-      "api": "https://apilj.com/api.php/provide/vod/",
-      "link": "https://apilj.com",
-      "source_url": "https://www.ziyuanzu.com/source/lajiaoziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 824.18,
+      "response_ms": 599.09,
       "rating": 4.5,
       "speed": "medium",
-      "resource_count": 223171,
-      "today_updates": 20,
+      "resource_count": 109913,
+      "today_updates": 17,
       "tags": [
-        "高清",
-        "采集站",
-        "影视资源"
+        "无广告",
+        "无水印",
+        "采集站"
       ],
-      "description": "辣椒资源采集站，提供影视资源API接口"
+      "description": "豪华资源采集站，无广告无水印"
     },
     {
-      "name": "大地资源站",
-      "api": "https://dadiapi.com/api.php",
-      "link": "https://dadiapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/dadiziyuanzhan",
+      "name": "湿乐园资源站",
+      "api": "https://xxavs.com/api.php/provide/vod/",
+      "link": "https://xxavs.com",
+      "source_url": "https://www.ziyuanzu.com/source/shileyuanziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 827.39,
+      "response_ms": 601.32,
       "rating": 4.1,
       "speed": "medium",
-      "resource_count": 50000,
-      "today_updates": 0,
+      "resource_count": 220238,
+      "today_updates": 2,
       "tags": [
-        "极速",
-        "热门",
-        "影视资源"
+        "综合",
+        "高清",
+        "热门"
       ],
-      "description": "大地资源采集站，提供影视资源API接口"
+      "description": "湿乐园采集站，提供影视资源API接口"
+    },
+    {
+      "name": "速播资源站",
+      "api": "https://subocj.com/api.php/provide/vod/",
+      "link": "https://subocj.com",
+      "source_url": "https://www.ziyuanzu.com/source/suboziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 618.91,
+      "rating": 4.4,
+      "speed": "medium",
+      "resource_count": 110815,
+      "today_updates": 17,
+      "tags": [
+        "JSON",
+        "稳定",
+        "采集站"
+      ],
+      "description": "速播资源采集站，JSON接口"
     },
     {
       "name": "百花资源站",
@@ -844,7 +768,7 @@
       "source_url": "https://www.ziyuanzu.com/source/baihuaziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 860.45,
+      "response_ms": 639.43,
       "rating": 4.3,
       "speed": "medium",
       "resource_count": 11523,
@@ -863,7 +787,7 @@
       "source_url": "https://www.ziyuanzu.com/source/heiliaoziyuanzhan",
       "status": "在线",
       "status_code": 500,
-      "response_ms": 884.38,
+      "response_ms": 643.9,
       "rating": 4.4,
       "speed": "medium",
       "resource_count": 98780,
@@ -876,99 +800,23 @@
       "description": "黑料资源采集站，提供影视资源API接口"
     },
     {
-      "name": "精品X资源站",
-      "api": "https://www.jingpinx.com/api.php/provide/vod",
-      "link": "https://www.jingpinx.com",
-      "source_url": "https://www.ziyuanzu.com/source/jingpinxziyuanzhan",
+      "name": "猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "link": "https://api.maoyanapi.top",
+      "source_url": "https://www.ziyuanzu.com/source/maoyanziyuan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 935.52,
+      "response_ms": 686.49,
       "rating": 4.4,
       "speed": "medium",
-      "resource_count": 52951,
-      "today_updates": 20,
+      "resource_count": 33824,
+      "today_updates": 30,
       "tags": [
-        "采集站",
-        "热门",
-        "极速"
-      ],
-      "description": "精品X资源采集站，提供影视资源API接口"
-    },
-    {
-      "name": "非凡资源站",
-      "api": "https://ffzy5.tv/api.php/provide/vod/",
-      "link": "https://ffzy5.tv",
-      "source_url": "https://www.ziyuanzu.com/source/feifanziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 941.55,
-      "rating": 4.4,
-      "speed": "medium",
-      "resource_count": 97851,
-      "today_updates": 12,
-      "tags": [
-        "JSON",
         "稳定",
+        "可靠",
         "采集站"
       ],
-      "description": "非凡资源采集站，JSON接口"
-    },
-    {
-      "name": "番茄资源站",
-      "api": "https://fqzy.me/api.php/provide/vod/",
-      "link": "https://fqzy.me",
-      "source_url": "https://www.ziyuanzu.com/source/fanjiaziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 1001.33,
-      "rating": 4,
-      "speed": "medium",
-      "resource_count": 110645,
-      "today_updates": 20,
-      "tags": [
-        "影视资源",
-        "精品",
-        "极速"
-      ],
-      "description": "番茄资源采集站，提供影视资源API接口"
-    },
-    {
-      "name": "乐播资源站",
-      "api": "https://lbapi9.com/api.php/provide/vod/",
-      "link": "https://lbapi9.com",
-      "source_url": "https://www.ziyuanzu.com/source/leboziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 1111.16,
-      "rating": 4.2,
-      "speed": "medium",
-      "resource_count": 326862,
-      "today_updates": 20,
-      "tags": [
-        "综合",
-        "API",
-        "稳定"
-      ],
-      "description": "乐播资源采集站，提供影视资源API接口"
-    },
-    {
-      "name": "桃花资源站",
-      "api": "https://thzy1.me/api.php/provide/vod/",
-      "link": "https://thzy1.me",
-      "source_url": "https://www.ziyuanzu.com/source/taohuaziyuanzhan",
-      "status": "在线",
-      "status_code": 200,
-      "response_ms": 1167.8,
-      "rating": 4.2,
-      "speed": "medium",
-      "resource_count": 138381,
-      "today_updates": 20,
-      "tags": [
-        "影视资源",
-        "综合",
-        "精品"
-      ],
-      "description": "桃花资源采集站，提供影视资源API接口"
+      "description": "猫眼资源采集站，稳定可靠"
     },
     {
       "name": "暴风资源站",
@@ -977,7 +825,7 @@
       "source_url": "https://www.ziyuanzu.com/source/baofengziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 1363.19,
+      "response_ms": 739.57,
       "rating": 4.6,
       "speed": "medium",
       "resource_count": 155982,
@@ -990,23 +838,175 @@
       "description": "暴风资源采集站，秒播体验无水印"
     },
     {
-      "name": "茅台资源站",
-      "api": "https://mtzy5.com/api.php/provide/vod/",
-      "link": "https://mtzy5.com",
-      "source_url": "https://www.ziyuanzu.com/source/maotaiziyuanzhan",
+      "name": "乐播资源站",
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "link": "https://lbapi9.com",
+      "source_url": "https://www.ziyuanzu.com/source/leboziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 1537.99,
-      "rating": 4.3,
+      "response_ms": 792.13,
+      "rating": 4.2,
       "speed": "medium",
-      "resource_count": 141529,
+      "resource_count": 326862,
       "today_updates": 20,
       "tags": [
-        "稳定",
-        "更新及时",
+        "综合",
+        "API",
+        "稳定"
+      ],
+      "description": "乐播资源采集站，提供影视资源API接口"
+    },
+    {
+      "name": "辣椒资源站",
+      "api": "https://apilj.com/api.php/provide/vod/",
+      "link": "https://apilj.com",
+      "source_url": "https://www.ziyuanzu.com/source/lajiaoziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 799.0,
+      "rating": 4.5,
+      "speed": "medium",
+      "resource_count": 223171,
+      "today_updates": 20,
+      "tags": [
+        "高清",
+        "采集站",
+        "影视资源"
+      ],
+      "description": "辣椒资源采集站，提供影视资源API接口"
+    },
+    {
+      "name": "奥斯卡资源站",
+      "api": "https://aosikazy.com/api.php/provide/vod/",
+      "link": "https://aosikazy.com",
+      "source_url": "https://www.ziyuanzu.com/source/aosikaziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 799.87,
+      "rating": 4.2,
+      "speed": "medium",
+      "resource_count": 212318,
+      "today_updates": 50,
+      "tags": [
+        "影视资源",
+        "精品",
         "采集站"
       ],
-      "description": "茅台资源采集站，稳定更新"
+      "description": "奥斯卡资源采集站，提供影视资源API接口"
+    },
+    {
+      "name": "非凡资源站",
+      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "link": "https://ffzy5.tv",
+      "source_url": "https://www.ziyuanzu.com/source/feifanziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 813.23,
+      "rating": 4.4,
+      "speed": "medium",
+      "resource_count": 97851,
+      "today_updates": 12,
+      "tags": [
+        "JSON",
+        "稳定",
+        "采集站"
+      ],
+      "description": "非凡资源采集站，JSON接口"
+    },
+    {
+      "name": "魔都资源站",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "link": "https://www.mdzyapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/modouziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 820.85,
+      "rating": 4.5,
+      "speed": "slow",
+      "resource_count": 87456,
+      "today_updates": 17,
+      "tags": [
+        "资源丰富",
+        "稳定",
+        "采集站"
+      ],
+      "description": "魔都资源采集站，资源丰富稳定"
+    },
+    {
+      "name": "鲨鱼资源站",
+      "api": "https://shayuapi.com/api.php/provide/vod/",
+      "link": "https://shayuapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/shayuziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 821.82,
+      "rating": 4.4,
+      "speed": "medium",
+      "resource_count": 278130,
+      "today_updates": 20,
+      "tags": [
+        "影视资源",
+        "综合",
+        "新站"
+      ],
+      "description": "鲨鱼资源采集站，提供影视资源API接口"
+    },
+    {
+      "name": "大地资源站",
+      "api": "https://dadiapi.com/api.php",
+      "link": "https://dadiapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/dadiziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 873.53,
+      "rating": 4.1,
+      "speed": "medium",
+      "resource_count": 50000,
+      "today_updates": 0,
+      "tags": [
+        "极速",
+        "热门",
+        "影视资源"
+      ],
+      "description": "大地资源采集站，提供影视资源API接口"
+    },
+    {
+      "name": "爱奇艺资源站",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "link": "https://iqiyizyapi.com",
+      "source_url": "https://www.ziyuanzu.com/source/aiqiyiziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 1020.57,
+      "rating": 4.4,
+      "speed": "medium",
+      "resource_count": 66369,
+      "today_updates": 15,
+      "tags": [
+        "资源丰富",
+        "稳定",
+        "采集站"
+      ],
+      "description": "爱奇艺资源采集站，资源丰富"
+    },
+    {
+      "name": "精品X资源站",
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "link": "https://www.jingpinx.com",
+      "source_url": "https://www.ziyuanzu.com/source/jingpinxziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 1041.35,
+      "rating": 4.4,
+      "speed": "medium",
+      "resource_count": 52951,
+      "today_updates": 20,
+      "tags": [
+        "采集站",
+        "热门",
+        "极速"
+      ],
+      "description": "精品X资源采集站，提供影视资源API接口"
     },
     {
       "name": "360资源站",
@@ -1015,7 +1015,7 @@
       "source_url": "https://www.ziyuanzu.com/source/360ziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 1570.22,
+      "response_ms": 1114.47,
       "rating": 4.5,
       "speed": "medium",
       "resource_count": 69275,
@@ -1034,7 +1034,7 @@
       "source_url": "https://www.ziyuanzu.com/source/aidanziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 1667.23,
+      "response_ms": 1117.94,
       "rating": 4.2,
       "speed": "slow",
       "resource_count": 178304,
@@ -1046,42 +1046,61 @@
       "description": "艾旦影视资源采集站，资源丰富"
     },
     {
-      "name": "爱奇艺资源站",
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "link": "https://iqiyizyapi.com",
-      "source_url": "https://www.ziyuanzu.com/source/aiqiyiziyuanzhan",
+      "name": "桃花资源站",
+      "api": "https://thzy1.me/api.php/provide/vod/",
+      "link": "https://thzy1.me",
+      "source_url": "https://www.ziyuanzu.com/source/taohuaziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 1835.76,
-      "rating": 4.4,
+      "response_ms": 1132.33,
+      "rating": 4.2,
       "speed": "medium",
-      "resource_count": 66369,
-      "today_updates": 15,
+      "resource_count": 138381,
+      "today_updates": 20,
       "tags": [
-        "资源丰富",
-        "稳定",
-        "采集站"
+        "影视资源",
+        "综合",
+        "精品"
       ],
-      "description": "爱奇艺资源采集站，资源丰富"
+      "description": "桃花资源采集站，提供影视资源API接口"
     },
     {
-      "name": "豪华资源站",
-      "api": "https://haohuazy.com/api.php/provide/vod/",
-      "link": "https://haohuazy.com",
-      "source_url": "https://www.ziyuanzu.com/source/haohuaziyuanzhan",
+      "name": "茅台资源站",
+      "api": "https://mtzy5.com/api.php/provide/vod/",
+      "link": "https://mtzy5.com",
+      "source_url": "https://www.ziyuanzu.com/source/maotaiziyuanzhan",
       "status": "在线",
       "status_code": 200,
-      "response_ms": 1841.12,
-      "rating": 4.5,
+      "response_ms": 1132.54,
+      "rating": 4.3,
       "speed": "medium",
-      "resource_count": 109913,
-      "today_updates": 17,
+      "resource_count": 141529,
+      "today_updates": 20,
       "tags": [
-        "无广告",
-        "无水印",
+        "稳定",
+        "更新及时",
         "采集站"
       ],
-      "description": "豪华资源采集站，无广告无水印"
+      "description": "茅台资源采集站，稳定更新"
+    },
+    {
+      "name": "番茄资源站",
+      "api": "https://fqzy.me/api.php/provide/vod/",
+      "link": "https://fqzy.me",
+      "source_url": "https://www.ziyuanzu.com/source/fanjiaziyuanzhan",
+      "status": "在线",
+      "status_code": 200,
+      "response_ms": 1155.53,
+      "rating": 4,
+      "speed": "medium",
+      "resource_count": 110645,
+      "today_updates": 20,
+      "tags": [
+        "影视资源",
+        "精品",
+        "极速"
+      ],
+      "description": "番茄资源采集站，提供影视资源API接口"
     },
     {
       "name": "细胞网资源站",
@@ -1120,25 +1139,6 @@
         "采集站"
       ],
       "description": "豆瓣资源采集站，稳定更新"
-    },
-    {
-      "name": "百度云资源站",
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "link": "https://api.apibdzy.com",
-      "source_url": "https://www.ziyuanzu.com/source/baiduyunziyuanzhan",
-      "status": "在线",
-      "status_code": null,
-      "response_ms": null,
-      "rating": 4.3,
-      "speed": "slow",
-      "resource_count": 48126,
-      "today_updates": 3,
-      "tags": [
-        "资源丰富",
-        "稳定",
-        "采集站"
-      ],
-      "description": "百度云资源采集站，资源丰富稳定"
     },
     {
       "name": "香蕉资源站",
